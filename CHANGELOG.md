@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.10](https://github.com/aakash1552005/rerunner/compare/v0.3.9...v0.3.10) (2026-12-07)
+
+
+### Features
+
+* **fuzz:** add deterministic cassette fault injection and terminal stream aborts ([#190](https://github.com/aakash1552005/rerunner/issues/190)) ([2757129](https://github.com/aakash1552005/rerunner/commit/2757129cab9cc1ccc5a8549146237f4f2e8c6b31))
+
 ## [0.3.9](https://github.com/aakash1552005/rerunner/compare/v0.3.8...v0.3.9) (2026-12-04)
 
 
